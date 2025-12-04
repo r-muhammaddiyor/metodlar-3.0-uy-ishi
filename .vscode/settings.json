@@ -1,3 +1,4 @@
 {
-  "terminal.integrated.shellIntegration.showCommandGuide": false
+  "terminal.integrated.shellIntegration.showCommandGuide": false,
+  "liveServer.settings.port": 5501
 }

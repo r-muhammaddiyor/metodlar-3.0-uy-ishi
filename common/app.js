@@ -20,7 +20,7 @@
 // INPUT (misol):
 // const sentence = "The quick brown fox jumps over the lazy dog";
 
-// // CODE SNIPPET (YOZILMAYDI вЂ” siz yozing):
+// // // CODE SNIPPET (YOZILMAYDI вЂ” siz yozing):
 // function getAcronym(sentence) {
 //   let words = sentence.split(" ")
 //   const firstWords = words.map((word) => {
@@ -34,9 +34,7 @@
 //   return wordsCombine;
 // }
 
-// const result = getAcronym(sentence);
-
-// console.log(result);
+// module.exports = {getAcronym , sentence}
 
 // ###############################
 // ####### 35-MASALA ############
@@ -75,9 +73,8 @@
 //   return removeLetter;
 // }
 
-// const result = extractNumbers(data)
+// module.exports = { extractNumbers, data };
 
-// console.log(result);
 
 // ###############################
 // ####### 36-MASALA ############
@@ -117,9 +114,7 @@
 //   return str;
 // }
 
-// const result = getUniqueColors(colors)
-
-// console.log(result);
+// module.exports = { getUniqueColors, colors };
 
 // ###############################
 // ####### 37-MASALA ############
@@ -167,9 +162,8 @@
 
 // }
 
-// const result = getTotalAmount(transactions);
+// module.exports = { getTotalAmount, transactions };
 
-// console.log(result);
 
 // ###############################
 // ####### 38-MASALA ############
@@ -194,7 +188,7 @@
 // INPUT (misol):
 // const message = '   hello   world   javascript   ';
 
-// CODE SNIPPET (YOZILMAYDI вЂ” siz yozing):
+// // CODE SNIPPET (YOZILMAYDI вЂ” siz yozing):
 // function cleanMessage(message) {
 //   const takeDown = message.trim();
 //   let arr = takeDown.split(" ");
@@ -207,9 +201,8 @@
 //   return str;
 // }
 
-// const result = cleanMessage(message);
+// module.exports = { cleanMessage, message };
 
-// console.log(result);
 
 // ###############################
 // ####### 39-MASALA ############
@@ -261,9 +254,7 @@
 //   return item;
 // }
 
-// const result = getElectronicsProducts(products);
-
-// console.log(result);
+// module.exports = { getElectronicsProducts, products };
 
 // ###############################
 // ####### 40-MASALA ############
@@ -306,9 +297,7 @@
 //   return formatted.join("; ");
 // }
 
-// const result = formatUserProfiles(usernames);
-
-// console.log(result);
+// module.exports = { formatUserProfiles, usernames };
 
 // ###############################
 // ####### 41-MASALA ############
@@ -349,9 +338,8 @@
 //   return total;
 // }
 
-// const result = filterAndSum(items);
+// module.exports = { filterAndSum, items };
 
-// console.log(result);
 
 // ###############################
 // ####### 42-MASALA ############
@@ -388,9 +376,8 @@
 //   return addedTen;
 // }
 
-// const result = addTenToOddNumbers(data);
+// module.exports = { addTenToOddNumbers, data };
 
-// console.log(result);
 
 // ###############################
 // ####### 43-MASALA ############
@@ -426,6 +413,9 @@
 //   })
 // }
 
+// module.exports = { getTeamRoster, teams43 };
+
+
 // ###############################
 // ####### 44-MASALA ############
 // ###############################
@@ -459,8 +449,7 @@
 //   return changed.join("");
 // }
 
-// const result = toCamelCase(text);
-// console.log(result);
+// module.exports = { toCamelCase, text };
 
 // ###############################
 // ####### 45-MASALA ############
@@ -498,7 +487,9 @@
 //   });
 //   console.log(result);
 // }
-// getAverageHighScores(scores);
+
+// module.exports = { getAverageHighScores, scores };
+
 
 // ###############################
 // ####### 46-MASALA ############
@@ -533,8 +524,8 @@
 //   return formatted.join(" - ");
 // }
 
-// const result = formatWords(data)
-// console.log(result);
+// module.exports = { formatWords, data };
+
 
 // ###############################
 // ####### 47-MASALA ############
@@ -572,9 +563,7 @@
 //     };
 //   });
 // }
-
-// const result = adjustInventory(inventory);
-// console.log(result);
+// module.exports = { adjustInventory, inventory };
 
 // ###############################
 // ####### 48-MASALA ############
@@ -610,8 +599,8 @@
 //   return prefixed.join(", ");
 // }
 
-// const result = getLongNames(names)
-// console.log(result);
+// module.exports = { getLongNames, names };
+
 
 // ###############################
 // ####### 49-MASALA ############
@@ -651,8 +640,8 @@
 //   return result;
 // }
 
-// const result = getWordsWithLength(text);
-// console.log(result);
+// module.exports = { getWordsWithLength, text };
+
 
 // ###############################
 // ####### 50-MASALA ############
@@ -699,8 +688,8 @@
 //   return filtered;
 // }
 
-// const result = getDiscountedPrices(products)
-// console.log(result);
+// module.exports = { getWordsWithLength, text };
+
 
 // =====================================================
 // DAVOM ETUVCHI MASALALAR (51-100)
@@ -741,8 +730,8 @@
 //   return formatted.join("; ");
 // }
 
-// const result = formatAddresses(addresses);
-// console.log(result);
+// module.exports = { formatAddresses, addresses };
+
 
 // ###############################
 // ####### 52-MASALA ############
@@ -779,8 +768,8 @@
 //   return sum.toFixed(2);
 // }
 
-// const result = calculateDividedSum(numbers);
-// console.log(result);
+// module.exports = { calculateDividedSum, numbers };
+
 
 // ###############################
 // ####### 53-MASALA ############
@@ -819,8 +808,8 @@
 //   return mapped.join(" | ");
 // }
 
-// const result = getActiveIds(data);
-// console.log(result);
+// module.exports = { getActiveIds, data };
+
 
 // ###############################
 // ####### 54-MASALA ############
@@ -857,5 +846,5 @@
 //   return usernames.join(", ");
 // }
 
-// const result = getUsernames(emails);
-// console.log(result);
+// module.exports = { getUsernames, emails };
+
